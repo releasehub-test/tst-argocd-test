@@ -1,0 +1,26 @@
+# JB-E2-G08TA (DEPLOY-CICD-ARGOCD-002 krok 11): zadanie PreSync czekające 15 minut — operacja synchronizacji zostaje „Running”.
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: jb-e2-g08ta-presync
+  namespace: default
+  annotations:
+    argocd.argoproj.io/hook: PreSync
+    argocd.argoproj.io/hook-delete-policy: BeforeHookCreation
+spec:
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: wait
+          image: nginx:1.27-alpine
+          imagePullPolicy: IfNotPresent
+          command: ["sh", "-c", "sleep 900"]
+          resources:
+            requests:
+              cpu: 5m
+              memory: 8Mi
+            limits:
+              cpu: 50m
+              memory: 32Mi

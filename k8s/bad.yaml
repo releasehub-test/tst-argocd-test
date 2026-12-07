@@ -1,8 +1,0 @@
-# JB-E2-G08TA (DEPLOY-CICD-ARGOCD-002 krok 6): zasób nieistniejącego typu — synchronizacja ArgoCD ma się nie udać.
-apiVersion: jb-e2-g08ta.example.com/v1
-kind: NieistniejacyTyp
-metadata:
-  name: jb-e2-g08ta-bad
-  namespace: default
-spec:
-  foo: bar
