@@ -1,1 +1,0 @@
-JB-R2I (DEPLOY-CICD-ARGOCD-002 krok 5): kolejny commit — aplikacja w ArgoCD staje się niezgodna z repozytorium.
