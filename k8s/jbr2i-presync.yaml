@@ -1,0 +1,17 @@
+# JB-R2I (DEPLOY-CICD-ARGOCD-002 krok 11): zadanie PreSync czekające 15 minut; usuwane po teście
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: jb-r2i-presync-wait
+  annotations:
+    argocd.argoproj.io/hook: PreSync
+    argocd.argoproj.io/hook-delete-policy: BeforeHookCreation
+spec:
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: wait
+          image: busybox:1.36
+          command: ["sh", "-c", "echo JB-R2I czekam 15 minut; sleep 900"]
