@@ -1,7 +1,0 @@
-# JB-R2I (DEPLOY-CICD-ARGOCD-002 krok 5): nowy zasób — aplikacja ArgoCD staje się niezgodna z repozytorium; usuwany po teście
-apiVersion: v1
-kind: ConfigMap
-metadata:
-  name: jb-r2i-krok5
-data:
-  opis: "JB-R2I krok 5"
