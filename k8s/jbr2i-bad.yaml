@@ -1,5 +1,0 @@
-# JB-R2I (DEPLOY-CICD-ARGOCD-002 krok 6): celowo błędny manifest — nieistniejący typ zasobu; usuwany po teście
-apiVersion: jbr2i.example.com/v1
-kind: NieistniejacyTypJbR2i
-metadata:
-  name: jb-r2i-bad
